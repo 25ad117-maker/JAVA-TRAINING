@@ -3,7 +3,7 @@ public class main1 {
         int a = 10;
 
         int b = ++a;
-        System.out.println()
+        System.out.println(b);
     }
     
 }
