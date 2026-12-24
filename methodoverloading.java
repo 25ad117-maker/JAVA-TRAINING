@@ -1,19 +1,24 @@
-package basic;
-
+package oops;
 public class methodoverloading {
-    static int add(int a, int b){
-        return a + b;
+    void calculator(int a, int b) {
+        int tot = a+ b;
+        System.out.println(tot);
     }
-    static int add(int a, int b, int c){
-        return a + b + c;
-    }
-    static double add(double a, double b){
-        return a + b;
+
+    void calculator(int a, int b, int c) {
+        int tot = a+b+c;
+        double avg = tot/3.0;
+        System.out.println( (avg));
+
     }
     public static void main(String[] args){
-        System.out.println(add(10, 20));
-        System.out.println(add(30, 40));
-        System.out.println(add(50.5,60.3));
+        methodoverloading c = new methodoverloading();
+        c.calculator(30, 40);
+        c.calculator(30, 40, 50);
+
+
     }
+}    
+
     
-}
+    
